@@ -22,8 +22,8 @@
   "author": "Tay2501",
   "license": "GPL v2.0",
   "devDependencies": {
-    "electron": "^13.1.7",
-    "electron-builder": "^22.9.1"
+    "electron": "^39.8.10",
+    "electron-builder": "^26.15.3"
   },
   "dependencies": {
     "electron-log": "^4.3.5",
